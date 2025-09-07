@@ -1,0 +1,23 @@
+{
+  "auto_retire": true,
+  "min_games_before_retirement": 10,
+  "retirement_threshold_rank": 10,
+  "categories": ["core", "experimental", "retired"],
+  "scan_interval_seconds": 60,
+  "enabled_categories": ["core", "experimental"],
+  "performance_tracking": {
+    "enable_leaderboard_sync": true,
+    "sync_interval_minutes": 5,
+    "track_decision_patterns": true
+  },
+  "strategy_promotion": {
+    "auto_promote_threshold_rank": 3,
+    "promote_after_games": 50,
+    "promote_to_core": true
+  },
+  "notifications": {
+    "log_retirements": true,
+    "log_promotions": true,
+    "log_new_discoveries": true
+  }
+}
