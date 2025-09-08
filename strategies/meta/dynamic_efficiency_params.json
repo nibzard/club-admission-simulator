@@ -1,0 +1,13 @@
+{
+  "young_penalty_mult": 0.6385855473029362,
+  "well_dressed_penalty_mult": 0.6093280072417981,
+  "empirical_probs": {
+    "young": 0.52,
+    "well_dressed": 0.48,
+    "both": 0.0
+  },
+  "games_played": 5,
+  "learning_rate": 0.05,
+  "target_efficiency": 0.65,
+  "last_updated": "2025-09-08T09:37:42.111495"
+}

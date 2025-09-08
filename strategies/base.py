@@ -4,7 +4,7 @@ Provides the abstract base class for all admission strategies
 """
 
 from abc import ABC, abstractmethod
-from typing import Dict, Any, Optional, Tuple
+from typing import Dict, Any, Optional, Tuple, List
 from datetime import datetime
 from dataclasses import dataclass, field
 
@@ -43,6 +43,10 @@ class AdmissionStrategy(ABC):
         self.metadata = self._get_metadata()
         self.performance = StrategyPerformance()
         self.current_game_stats = {}
+        self._optimized_params_loaded = False
+        
+        # Load optimized parameters if available
+        self._load_optimized_parameters()
         
     @abstractmethod
     def _get_metadata(self) -> StrategyMetadata:
@@ -62,6 +66,42 @@ class AdmissionStrategy(ABC):
             True to admit, False to reject
         """
         pass
+    
+    def get_tunable_parameters(self) -> List['ParameterDefinition']:
+        """
+        Return list of tunable parameters for optimization.
+        Override in child classes to enable parameter optimization.
+        """
+        return []
+    
+    def _load_optimized_parameters(self):
+        """Load optimized parameters if available."""
+        if self._optimized_params_loaded:
+            return
+            
+        try:
+            # Lazy import to avoid circular dependency
+            from strategies.meta.parameter_optimization import ParameterStorage
+            
+            storage = ParameterStorage()
+            optimized_params = storage.load_best_parameters(self.__class__.__name__)
+            
+            if optimized_params:
+                # Apply optimized parameters
+                for param_name, param_value in optimized_params.items():
+                    if hasattr(self, param_name):
+                        setattr(self, param_name, param_value)
+                        print(f"Loaded optimized parameter {param_name}={param_value} for {self.__class__.__name__}")
+                
+                self._optimized_params_loaded = True
+                
+        except Exception as e:
+            # Fail silently if optimization framework not available
+            pass
+    
+    def supports_parameter_optimization(self) -> bool:
+        """Check if this strategy supports parameter optimization."""
+        return len(self.get_tunable_parameters()) > 0
         
     def initialize_game(self, game_config: Optional[Dict] = None):
         """Called at the start of each game"""

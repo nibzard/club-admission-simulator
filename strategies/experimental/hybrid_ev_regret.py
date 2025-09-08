@@ -78,7 +78,14 @@ class HybridEVRegret(AdmissionStrategy):
         rem_w = stats["quotas"]["well_dressed"]["needed"]
         rem_y = stats["quotas"]["young"]["needed"]
 
-        if remaining_capacity <= 0 or (w + y) == 0:
+        if remaining_capacity <= 0:
+            return False
+            
+        # CRITICAL: After quotas are met, fill venue to full capacity
+        if rem_w == 0 and rem_y == 0:
+            return True
+
+        if (w + y) == 0:
             return False
 
         if max(rem_w - w, rem_y - y) > remaining_capacity - 1:

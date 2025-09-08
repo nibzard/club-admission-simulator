@@ -41,7 +41,7 @@ def play_game(strategy: AdmissionStrategy, strategy_manager: StrategyManager, de
         while True:
             # Get next candidate
             try:
-                response = requests.get(f"{strategy_manager.api_base_url}/game/{game_id}/person", timeout=10)
+                response = requests.get(f"{strategy_manager.api_base_url}/game/{game_id}/candidate", timeout=10)
                 if response.status_code == 404:
                     break  # Game over
                 response.raise_for_status()

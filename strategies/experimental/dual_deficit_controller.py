@@ -82,6 +82,10 @@ class DualDeficitController(AdmissionStrategy):
         if remaining_capacity <= 0:
             return False
             
+        # CRITICAL: After quotas are met, fill venue to full capacity
+        if rem_w == 0 and rem_y == 0:
+            return True
+            
         # Always accept dual-attribute candidates
         if total_attrs >= 2:
             return True

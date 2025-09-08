@@ -130,11 +130,15 @@ class RBCRInspired(AdmissionStrategy):
         if remaining_capacity <= 0:
             return False
 
-        if y + w == 2:
-            return True
-
         rem_y = stats["quotas"]["young"]["needed"]
         rem_w = stats["quotas"]["well_dressed"]["needed"]
+        
+        # CRITICAL: After quotas are met, fill venue to full capacity
+        if rem_w == 0 and rem_y == 0:
+            return True
+
+        if y + w == 2:
+            return True
         shortage_y = max(0, rem_y)
         shortage_w = max(0, rem_w)
 

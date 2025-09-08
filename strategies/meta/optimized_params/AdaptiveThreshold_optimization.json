@@ -1,0 +1,32 @@
+{
+  "best_params": {
+    "early_game_threshold": 0.1757021949194298,
+    "mid_game_threshold": 0.8396168218282695,
+    "mid_game_capacity_factor": 0.4058682350455011
+  },
+  "best_score": 888.0,
+  "total_evaluations": 8,
+  "improvement_history": [
+    [
+      0,
+      908.5,
+      {
+        "early_game_threshold": 0.15790985476243535,
+        "mid_game_threshold": 0.5193798024835664,
+        "mid_game_capacity_factor": 0.5690524445454901
+      }
+    ],
+    [
+      7,
+      888.0,
+      {
+        "early_game_threshold": 0.1757021949194298,
+        "mid_game_threshold": 0.8396168218282695,
+        "mid_game_capacity_factor": 0.4058682350455011
+      }
+    ]
+  ],
+  "optimization_time": 0.1237,
+  "strategy_name": "AdaptiveThreshold",
+  "timestamp": "2025-09-08T10:38:42.353916"
+}

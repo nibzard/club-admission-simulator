@@ -1,0 +1,232 @@
+{
+  "history": [
+    {
+      "game_num": 1,
+      "rejections": 1052,
+      "admitted": 1000,
+      "efficiency": 0.6369395711500975,
+      "young_admitted": 630,
+      "well_dressed_admitted": 677,
+      "timestamp": "2025-09-08T08:12:34.321018"
+    },
+    {
+      "game_num": 2,
+      "rejections": 1026,
+      "admitted": 1000,
+      "efficiency": 0.6293188548864758,
+      "young_admitted": 643,
+      "well_dressed_admitted": 632,
+      "timestamp": "2025-09-08T08:13:39.126191"
+    },
+    {
+      "game_num": 3,
+      "rejections": 1035,
+      "admitted": 1000,
+      "efficiency": 0.6334152334152334,
+      "young_admitted": 650,
+      "well_dressed_admitted": 639,
+      "timestamp": "2025-09-08T08:14:44.506000"
+    },
+    {
+      "game_num": 4,
+      "rejections": 902,
+      "admitted": 1000,
+      "efficiency": 0.6713985278654049,
+      "young_admitted": 645,
+      "well_dressed_admitted": 632,
+      "timestamp": "2025-09-08T08:15:46.848310"
+    },
+    {
+      "game_num": 5,
+      "rejections": 953,
+      "admitted": 1000,
+      "efficiency": 0.6600102406554019,
+      "young_admitted": 639,
+      "well_dressed_admitted": 650,
+      "timestamp": "2025-09-08T08:16:50.293869"
+    },
+    {
+      "game_num": 1,
+      "rejections": 948,
+      "admitted": 1000,
+      "efficiency": 0.6550308008213552,
+      "young_admitted": 640,
+      "well_dressed_admitted": 636,
+      "timestamp": "2025-09-08T08:36:38.549154"
+    },
+    {
+      "game_num": 2,
+      "rejections": 890,
+      "admitted": 1000,
+      "efficiency": 0.6857142857142857,
+      "young_admitted": 629,
+      "well_dressed_admitted": 667,
+      "timestamp": "2025-09-08T08:37:36.861358"
+    },
+    {
+      "game_num": 3,
+      "rejections": 891,
+      "admitted": 1000,
+      "efficiency": 0.7001586462189318,
+      "young_admitted": 667,
+      "well_dressed_admitted": 657,
+      "timestamp": "2025-09-08T08:38:35.446511"
+    },
+    {
+      "game_num": 4,
+      "rejections": 1036,
+      "admitted": 1000,
+      "efficiency": 0.638015717092338,
+      "young_admitted": 663,
+      "well_dressed_admitted": 636,
+      "timestamp": "2025-09-08T08:39:39.855272"
+    },
+    {
+      "game_num": 5,
+      "rejections": 1073,
+      "admitted": 1000,
+      "efficiency": 0.61794500723589,
+      "young_admitted": 619,
+      "well_dressed_admitted": 662,
+      "timestamp": "2025-09-08T08:40:45.129194"
+    },
+    {
+      "game_num": 6,
+      "rejections": 989,
+      "admitted": 1000,
+      "efficiency": 0.6601307189542484,
+      "young_admitted": 636,
+      "well_dressed_admitted": 677,
+      "timestamp": "2025-09-08T08:41:47.603065"
+    },
+    {
+      "game_num": 7,
+      "rejections": 1099,
+      "admitted": 1000,
+      "efficiency": 0.6260123868508813,
+      "young_admitted": 671,
+      "well_dressed_admitted": 643,
+      "timestamp": "2025-09-08T08:42:53.730018"
+    },
+    {
+      "game_num": 8,
+      "rejections": 987,
+      "admitted": 1000,
+      "efficiency": 0.6401610468042275,
+      "young_admitted": 636,
+      "well_dressed_admitted": 636,
+      "timestamp": "2025-09-08T08:43:56.367883"
+    },
+    {
+      "game_num": 9,
+      "rejections": 1137,
+      "admitted": 1000,
+      "efficiency": 0.6092653252222742,
+      "young_admitted": 635,
+      "well_dressed_admitted": 667,
+      "timestamp": "2025-09-08T08:45:03.986502"
+    },
+    {
+      "game_num": 10,
+      "rejections": 1015,
+      "admitted": 1000,
+      "efficiency": 0.6456575682382134,
+      "young_admitted": 662,
+      "well_dressed_admitted": 639,
+      "timestamp": "2025-09-08T08:46:08.504207"
+    },
+    {
+      "game_num": 1,
+      "rejections": 975,
+      "admitted": 1000,
+      "efficiency": 0.6531645569620254,
+      "young_admitted": 631,
+      "well_dressed_admitted": 659,
+      "timestamp": "2025-09-08T09:50:43.214798"
+    },
+    {
+      "game_num": 2,
+      "rejections": 969,
+      "admitted": 1000,
+      "efficiency": 0.6561706449974607,
+      "young_admitted": 649,
+      "well_dressed_admitted": 643,
+      "timestamp": "2025-09-08T09:51:44.206151"
+    },
+    {
+      "game_num": 3,
+      "rejections": 1053,
+      "admitted": 1000,
+      "efficiency": 0.6302971261568436,
+      "young_admitted": 662,
+      "well_dressed_admitted": 632,
+      "timestamp": "2025-09-08T09:52:48.249771"
+    },
+    {
+      "game_num": 4,
+      "rejections": 1047,
+      "admitted": 1000,
+      "efficiency": 0.626770884220811,
+      "young_admitted": 658,
+      "well_dressed_admitted": 625,
+      "timestamp": "2025-09-08T09:53:53.301491"
+    },
+    {
+      "game_num": 5,
+      "rejections": 992,
+      "admitted": 1000,
+      "efficiency": 0.642570281124498,
+      "young_admitted": 636,
+      "well_dressed_admitted": 644,
+      "timestamp": "2025-09-08T09:54:56.356239"
+    },
+    {
+      "game_num": 6,
+      "rejections": 904,
+      "admitted": 1000,
+      "efficiency": 0.6832983193277311,
+      "young_admitted": 657,
+      "well_dressed_admitted": 644,
+      "timestamp": "2025-09-08T09:55:56.917739"
+    },
+    {
+      "game_num": 7,
+      "rejections": 904,
+      "admitted": 1000,
+      "efficiency": 0.6675420168067226,
+      "young_admitted": 640,
+      "well_dressed_admitted": 631,
+      "timestamp": "2025-09-08T09:56:57.595512"
+    },
+    {
+      "game_num": 8,
+      "rejections": 1028,
+      "admitted": 1000,
+      "efficiency": 0.6523668639053254,
+      "young_admitted": 678,
+      "well_dressed_admitted": 645,
+      "timestamp": "2025-09-08T09:58:02.404644"
+    },
+    {
+      "game_num": 9,
+      "rejections": 986,
+      "admitted": 1000,
+      "efficiency": 0.6565961732124874,
+      "young_admitted": 668,
+      "well_dressed_admitted": 636,
+      "timestamp": "2025-09-08T09:59:05.880763"
+    },
+    {
+      "game_num": 10,
+      "rejections": 1193,
+      "admitted": 1000,
+      "efficiency": 0.6037391700866394,
+      "young_admitted": 627,
+      "well_dressed_admitted": 697,
+      "timestamp": "2025-09-08T10:00:16.909430"
+    }
+  ],
+  "best_performance": 890,
+  "best_params": null,
+  "last_updated": "2025-09-08T10:00:16.960162"
+}

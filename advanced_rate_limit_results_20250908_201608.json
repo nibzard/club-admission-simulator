@@ -1,0 +1,60 @@
+{
+  "burst_patterns": {
+    "rapid_burst": {
+      "error": "Could not create game"
+    },
+    "medium_burst": {
+      "error": "Could not create game"
+    },
+    "sustained_burst": {
+      "error": "Could not create game"
+    },
+    "micro_burst": {
+      "error": "Could not create game"
+    }
+  },
+  "sliding_window": {
+    "window_60s_even": {
+      "error": "Could not create game"
+    },
+    "window_60s_front": {
+      "error": "Could not create game"
+    },
+    "window_60s_back": {
+      "error": "Could not create game"
+    },
+    "window_30s_even": {
+      "error": "Could not create game"
+    }
+  },
+  "soft_rate_limiting": {
+    "error": "Could not create game"
+  },
+  "concurrent_games": {
+    "error": "No concurrent results obtained"
+  },
+  "comprehensive_report": {
+    "test_summary": {
+      "total_requests": 12,
+      "successful_requests": 0,
+      "rate_limited_429": 12,
+      "no_next_person": 0,
+      "success_rate": 0.0,
+      "games_created": 0
+    },
+    "timing_analysis": {
+      "total_duration_seconds": 1.893876552581787,
+      "overall_request_rate": 6.33621023695618,
+      "avg_response_time": 0.21075453360875449,
+      "response_time_std": 0.0115207748561866,
+      "min_response_time": 0.1939096450805664,
+      "max_response_time": 0.23029184341430664
+    },
+    "rate_limiting_indicators": {
+      "explicit_429_errors": 12,
+      "soft_limiting_signals": 0,
+      "response_time_variance_high": false,
+      "likely_rate_limited": true
+    }
+  }
+}

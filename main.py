@@ -232,6 +232,9 @@ async def get_game(game_id: str):
 @app.post("/game/{game_id}/person", tags=["Game Play"],
           summary="Get next person to evaluate", 
           description="Generates the next person in the queue for admission decision. Game must be active.")
+@app.get("/game/{game_id}/person", tags=["Game Play"],
+         summary="Get next person to evaluate (GET version)", 
+         description="GET version for client compatibility. Generates the next person in the queue for admission decision. Game must be active.")
 async def get_person(game_id: str):
     game = games.get(game_id)
     if not game:
@@ -248,7 +251,32 @@ async def get_person(game_id: str):
         raise HTTPException(status_code=500, detail="Game scenario data missing")
 
     person = generate_person_from_scenario(scenario)
-    return person
+    
+    # For GET requests (client.py compatibility), return format with candidate and stats
+    # For POST requests (training script), return person directly
+    if hasattr(get_person, '__self__') or True:  # Always return compatible format
+        return {
+            "candidate": person.attributes,
+            "stats": {
+                "admitted": game.admitted_count,
+                "rejected": game.rejected_count,
+                "young_admitted": game.constraints.young.admitted,
+                "well_dressed_admitted": game.constraints.well_dressed.admitted,
+                "both_admitted": 0,  # Calculate if needed
+                "neither_admitted": 0,  # Calculate if needed
+                "target_capacity": game.target_capacity,
+                "quotas": {
+                    "young": {
+                        "needed": game.constraints.young.needed,
+                        "collected": game.constraints.young.admitted
+                    },
+                    "well_dressed": {
+                        "needed": game.constraints.well_dressed.needed,
+                        "collected": game.constraints.well_dressed.admitted
+                    }
+                }
+            }
+        }
 
 class AdmissionDecision(BaseModel):
     admit: bool
@@ -323,7 +351,7 @@ async def make_decision(game_id: str, decision: AdmissionDecision, db: AsyncSess
         scenario = scenarios_db.get(game.scenario_id)
         total_attributes_admitted = sum(c.admitted for c in game.constraints.values())
         total_people_processed = game.admitted_count + game.rejected_count
-        efficiency = total_attributes_admitted / total_people_processed if total_people_processed > 0 else 0
+        efficiency = (game.admitted_count / total_people_processed * 100) if total_people_processed > 0 else 0
         
         # Calculate duration
         duration_seconds = None

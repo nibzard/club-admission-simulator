@@ -30,5 +30,9 @@ class ForwardLookingGreedy(AdmissionStrategy):
         rem_w = stats["quotas"]["well_dressed"]["needed"]
         rem_y = stats["quotas"]["young"]["needed"]
         
+        # CRITICAL: After quotas are met, fill venue to full capacity
+        if rem_w == 0 and rem_y == 0:
+            return True
+        
         # Check if admitting this person makes it impossible to fill the largest remaining quota
         return max(rem_w - w, rem_y - y) <= (stats["target_capacity"] - (stats["admitted"] + 1))

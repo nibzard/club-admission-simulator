@@ -52,18 +52,23 @@ class YourStrategyName(AdmissionStrategy):
         w = 1 if attributes.get("well_dressed") else 0
         y = 1 if attributes.get("young") else 0
         
-        # YOUR STRATEGY LOGIC GOES HERE
-        # Example basic structure:
-        
-        if (w + y) == 0:
-            return False  # Never admit people with no desired attributes
-            
         rem_w = stats["quotas"]["well_dressed"]["needed"]
         rem_y = stats["quotas"]["young"]["needed"] 
         remaining_capacity = stats["target_capacity"] - stats["admitted"]
         
         if remaining_capacity <= 0:
             return False
+            
+        # CRITICAL: After quotas are met, fill venue to full capacity (1000)
+        if rem_w == 0 and rem_y == 0:
+            # Admit everyone to reach target capacity
+            return True
+            
+        # YOUR STRATEGY LOGIC GOES HERE - for when quotas not yet met
+        # Example basic structure:
+        
+        if (w + y) == 0:
+            return False  # Never admit people with no desired attributes when quotas unmet
             
         # Always admit dual-attribute candidates (common pattern)
         if (w + y) == 2:
